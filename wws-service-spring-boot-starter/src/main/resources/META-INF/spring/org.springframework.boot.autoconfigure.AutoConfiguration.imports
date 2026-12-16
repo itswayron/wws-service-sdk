@@ -1,0 +1,4 @@
+dev.wayron.wws.sdk.spring.autoconfigure.WwsServiceAutoConfiguration
+dev.wayron.wws.sdk.spring.autoconfigure.WwsWebMvcAutoConfiguration
+dev.wayron.wws.sdk.spring.autoconfigure.WwsSecurityAutoConfiguration
+dev.wayron.wws.sdk.spring.autoconfigure.WwsRedisEventsAutoConfiguration
